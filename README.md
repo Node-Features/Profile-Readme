@@ -13,7 +13,7 @@ I enjoy building software that solves real-world business problems through scala
 ---
 
 <p>
-<img src="https://skillicons.dev/icons?i=cpp,ts,js,nodejs,nextjs,postgres,redis,docker,git,linux" />
+<img src="https://skillicons.dev/icons?i=cpp,c,go,ts,js,nodejs,nextjs,postgres,redis,docker,git,linux" />
 </p>
 
 <p>
@@ -80,6 +80,8 @@ Designed and developed a production payment management system supporting real bu
 ### Languages
 
 * C++
+* C
+* GO
 * TypeScript
 * JavaScript
 * SQL
@@ -87,6 +89,7 @@ Designed and developed a production payment management system supporting real bu
 ### Backend
 
 * Node.js
+* GO
 * Next.js
 * REST APIs
 
