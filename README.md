@@ -81,7 +81,7 @@ Designed and developed a production payment management system supporting real bu
 
 * C++
 * C
-* GO
+* Go
 * TypeScript
 * JavaScript
 * SQL
@@ -89,7 +89,7 @@ Designed and developed a production payment management system supporting real bu
 ### Backend
 
 * Node.js
-* GO
+* Go
 * Next.js
 * REST APIs
 
